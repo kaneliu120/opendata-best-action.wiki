@@ -2,7 +2,7 @@
 
 ### Which datasets can I use?
 
-Any source and endpoint of the OpenData Best catalog. Run the action with dataset: catalog to list them, or browse the specification pages.
+Any source and endpoint of the OpenData Shop catalog. Run the action with dataset: catalog to list them, or browse the specification pages.
 
 ### What happens when a job runs long?
 
